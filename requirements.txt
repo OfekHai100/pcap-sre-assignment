@@ -1,0 +1,4 @@
+scapy
+elasticsearch>=8.11.1,<9
+prometheus-client
+python-dotenv
